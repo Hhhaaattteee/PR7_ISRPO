@@ -1,0 +1,51 @@
+﻿<Window x:Class="PR7_ISRPO.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:PR7_ISRPO"
+        mc:Ignorable="d"
+        Title="Ремонтный расчет" Height="770" Width="500">
+    <Grid Margin="10">
+        <StackPanel>
+            <Label Content="Ширина комнаты (м)"/>
+            <TextBox x:Name="WidthTextBox" Margin="0,5" />
+
+            <Label Content="Длина комнаты (м)"/>
+            <TextBox x:Name="LengthTextBox" Margin="0,5" />
+
+            <Label Content="Высота комнаты (м)"/>
+            <TextBox x:Name="HeightTextBox" Margin="0,5"/>
+
+            <Label Content="Высота окна (м)"/>
+            <TextBox x:Name="WindowHeightTextBox" Margin="0,5"/>
+
+            <Label Content="Ширина окна (м)"/>
+            <TextBox x:Name="WindowWidthTextBox" Margin="0,5" />
+
+            <Label Content="Высота двери (м)"/>
+            <TextBox x:Name="DoorHeightTextBox" Margin="0,5" />
+
+            <Label Content="Ширина двери (м)"/>
+            <TextBox x:Name="DoorWidthTextBox" Margin="0,5" />
+
+            <Label Content="Ширина рулона обоев (м)"/>
+            <TextBox x:Name="RollWidthTextBox" Margin="0,5" />
+
+            <Label Content="Ширина линолеума (м)"/>
+            <TextBox x:Name="LinoleumWidthTextBox" Margin="0,5" />
+
+            <Label Content="Расход краски (л/м²)"/>
+            <TextBox x:Name="PaintConsumptionTextBox" Margin="0,5"/>
+
+            <Label Content="Объем банки (л)"/>
+            <TextBox x:Name="CanVolumeTextBox" Margin="0,5"/>
+
+            <Button Content="Рассчитать" Click="CalculateButton_Click" Margin="0,10"/>
+
+            <TextBlock x:Name="WallpaperResult" Text="Обои: " Margin="0,5"/>
+            <TextBlock x:Name="LinoleumResult" Text="Линолеум: " Margin="0,5"/>
+            <TextBlock x:Name="PaintResult" Text="Краска: " Margin="0,5"/>
+        </StackPanel>
+    </Grid>
+</Window>
